@@ -1,0 +1,5 @@
+# 通知清单按文件的原始字节计算哈希。
+licenses/*.txt -text -whitespace
+LICENSE text eol=lf
+NOTICE text eol=lf
+*.go text eol=lf

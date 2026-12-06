@@ -1,0 +1,252 @@
+[
+  {
+    "Module": "Go-standard-library",
+    "Version": "go version go1.27.4 linux/amd64",
+    "Notices": [
+      {
+        "File": "Go-standard-library__LICENSE.txt",
+        "SHA256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      },
+      {
+        "File": "Go-standard-library__PATENTS.txt",
+        "SHA256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/google/uuid",
+    "Version": "v1.6.0",
+    "Notices": [
+      {
+        "File": "github.com__google__uuid__LICENSE.txt",
+        "SHA256": "0a8d61ed3cbfd5312326e8126c31ce9c627a283adc99131b56896d29ada04b2d"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/datachannel",
+    "Version": "v1.6.4",
+    "Notices": [
+      {
+        "File": "github.com__pion__datachannel__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/dtls/v3",
+    "Version": "v3.1.16",
+    "Notices": [
+      {
+        "File": "github.com__pion__dtls__v3__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/ice/v4",
+    "Version": "v4.4.9",
+    "Notices": [
+      {
+        "File": "github.com__pion__ice__v4__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/interceptor",
+    "Version": "v0.1.51",
+    "Notices": [
+      {
+        "File": "github.com__pion__interceptor__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/logging",
+    "Version": "v0.2.4",
+    "Notices": [
+      {
+        "File": "github.com__pion__logging__LICENSE.txt",
+        "SHA256": "87272dba8c4fcf57101a3195f4f53f7b010b6e153b9b0977bb1a3f91acddf691"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/mdns/v2",
+    "Version": "v2.2.2",
+    "Notices": [
+      {
+        "File": "github.com__pion__mdns__v2__LICENSE.txt",
+        "SHA256": "83e4dd21429a91fb7cea67a476032a9641425e5355df2e0f589a738b6ec9fd2c"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/randutil",
+    "Version": "v0.1.0",
+    "Notices": [
+      {
+        "File": "github.com__pion__randutil__LICENSE.txt",
+        "SHA256": "badaf9bc72e71d5a70e7604c636b5b7adf79b9cafc188688438105d2b1e54722"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/rtcp",
+    "Version": "v1.2.20",
+    "Notices": [
+      {
+        "File": "github.com__pion__rtcp__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/rtp",
+    "Version": "v1.10.6",
+    "Notices": [
+      {
+        "File": "github.com__pion__rtp__LICENSE.txt",
+        "SHA256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/sctp",
+    "Version": "v1.12.1",
+    "Notices": [
+      {
+        "File": "github.com__pion__sctp__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/sdp/v3",
+    "Version": "v3.0.20",
+    "Notices": [
+      {
+        "File": "github.com__pion__sdp__v3__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/srtp/v3",
+    "Version": "v3.1.3",
+    "Notices": [
+      {
+        "File": "github.com__pion__srtp__v3__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/stun/v4",
+    "Version": "v4.0.1",
+    "Notices": [
+      {
+        "File": "github.com__pion__stun__v4__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/transport/v5",
+    "Version": "v5.1.5",
+    "Notices": [
+      {
+        "File": "github.com__pion__transport__v5__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/turn/v5",
+    "Version": "v5.1.3",
+    "Notices": [
+      {
+        "File": "github.com__pion__turn__v5__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/pion/webrtc/v4",
+    "Version": "v4.2.29",
+    "Notices": [
+      {
+        "File": "github.com__pion__webrtc__v4__LICENSE.txt",
+        "SHA256": "6483daf6c8aa2c8192528e60be098aa82dd18f6d7b96dc8246f4f7c3333fbf3f"
+      }
+    ]
+  },
+  {
+    "Module": "github.com/wlynxg/anet",
+    "Version": "v0.0.5",
+    "Notices": [
+      {
+        "File": "github.com__wlynxg__anet__LICENSE.txt",
+        "SHA256": "6b8970dbe36fe214fd02b438c06daee19897708e435d761ecd18adc9ef7e7a05"
+      }
+    ]
+  },
+  {
+    "Module": "golang.org/x/crypto",
+    "Version": "v0.53.0",
+    "Notices": [
+      {
+        "File": "golang.org__x__crypto__LICENSE.txt",
+        "SHA256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      },
+      {
+        "File": "golang.org__x__crypto__PATENTS.txt",
+        "SHA256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ]
+  },
+  {
+    "Module": "golang.org/x/net",
+    "Version": "v0.56.0",
+    "Notices": [
+      {
+        "File": "golang.org__x__net__LICENSE.txt",
+        "SHA256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      },
+      {
+        "File": "golang.org__x__net__PATENTS.txt",
+        "SHA256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ]
+  },
+  {
+    "Module": "golang.org/x/sys",
+    "Version": "v0.46.0",
+    "Notices": [
+      {
+        "File": "golang.org__x__sys__LICENSE.txt",
+        "SHA256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      },
+      {
+        "File": "golang.org__x__sys__PATENTS.txt",
+        "SHA256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ]
+  },
+  {
+    "Module": "golang.org/x/time",
+    "Version": "v0.14.0",
+    "Notices": [
+      {
+        "File": "golang.org__x__time__LICENSE.txt",
+        "SHA256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      },
+      {
+        "File": "golang.org__x__time__PATENTS.txt",
+        "SHA256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ]
+  }
+]

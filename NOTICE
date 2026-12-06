@@ -1,0 +1,7 @@
+rdp-media-rtc
+Copyright (c) 2026 Shared Desktop contributors
+
+Original relay code is licensed under MIT; see LICENSE and LICENSE_SCOPE.md.
+This relay uses Pion WebRTC and other Go modules. Their original license,
+copyright and patent notices are provided separately in licenses/.
+See THIRD_PARTY.md and the binary-specific licenses/components.json.
