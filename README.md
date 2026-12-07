@@ -1,6 +1,6 @@
-# rdp-media-rtc：可选的 WebRTC 媒体中继
+# TurnPair Media RTC：可选的 WebRTC 媒体中继
 
-rdp-media-rtc 是 rdp_forward 的可选 UDP 媒体通道。它用 Pion WebRTC DataChannel 把已有的 SDM1 音视频包发给浏览器，不负责采集或转码，也不需要单独安装常驻服务。每个视频租约使用独立进程和 UDP 端口；RTC 不可用时由网关回退到 WSS。
+turnpair-media-rtc 是 turnpair 的可选 UDP 媒体通道。它用 Pion WebRTC DataChannel 把已有的 SDM1 音视频包发给浏览器，不负责采集或转码，也不需要单独安装常驻服务。每个视频租约使用独立进程和 UDP 端口；RTC 不可用时由网关回退到 WSS。
 
 当前连接只支持 UDP4，不使用 STUN/TURN 或 TCP 候选。公网部署需要配置可达的 UDP 端口。
 
@@ -58,7 +58,7 @@ Pion 及中继所含依赖使用 MIT 或 BSD 许可证，中继未引入 GPL 或
 
 ## 网关集成
 
-本仓库由 `rdp_forward` 在 `4e7a48e` 处拆分并保留相关文件历史。网关以 Git 子模块 `native/rtc` 固定组件版本。在网关根目录运行以下命令，将产物放入网关的运行时目录。
+本仓库由 `turnpair` 在 `4e7a48e` 处拆分并保留相关文件历史。网关以 Git 子模块 `native/rtc` 固定组件版本。在网关根目录运行以下命令，将产物放入网关的运行时目录。
 
 ```sh
 make -C native/rtc OUTPUT_DIR=../../.local/runtime build
